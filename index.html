@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="11 Yards makes real estate discovery and investment easier. Explore residential, commercial and plotted developments in Ahmedabad.">
+<title>11 Yards | Your Property. Our Priority.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--black:#101010;--ink:#171717;--gold:#c7a45b;--gold2:#e2c887;--cream:#f5f2eb;--muted:#aaa69e;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,90%);margin:auto}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18;position:absolute;top:0;left:0;right:0;z-index:5}.brand{font-size:25px;font-weight:700;letter-spacing:5px}.brand span{color:var(--gold)}.navlinks{display:flex;gap:30px;color:#ddd;font-size:13px}.navlinks a:hover{color:var(--gold2)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border:1px solid var(--gold);color:var(--gold2);font-size:12px;letter-spacing:1.2px;text-transform:uppercase;transition:.25s}.nav-cta:hover,.btn:hover{background:var(--gold);color:#111}
+.hero{min-height:760px;display:flex;align-items:center;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(8,8,8,.92) 0%,rgba(8,8,8,.73) 48%,rgba(8,8,8,.25) 100%),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85') center/cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#101010 0%,transparent 32%);pointer-events:none}.hero-content{position:relative;z-index:1;padding-top:100px;max-width:700px}.eyebrow{color:var(--gold2);font-size:11px;letter-spacing:3px;text-transform:uppercase;font-weight:600}.hero h1{font-family:"Playfair Display",serif;font-size:clamp(48px,7vw,86px);line-height:1.06;font-weight:500;margin:22px 0}.hero h1 em{font-style:normal;color:var(--gold2)}.hero p{font-size:16px;line-height:1.8;color:#ddd;max-width:520px;margin-bottom:34px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn.fill{background:var(--gold);color:#111}.scroll-note{position:absolute;right:5%;bottom:90px;z-index:1;color:#ddd;font-size:10px;letter-spacing:2px;writing-mode:vertical-rl}
+section{padding:105px 0}.section-head{max-width:680px;margin-bottom:48px}.section-head h2{font-family:"Playfair Display",serif;font-size:clamp(34px,4vw,52px);font-weight:500;margin:14px 0}.section-head p{color:#aaa;line-height:1.8}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-photo{height:500px;background:url('https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=85') center/cover;position:relative}.about-photo:after{content:"";position:absolute;inset:18px;border:1px solid #d2b56b99}.about-copy h2{font:500 clamp(35px,4vw,51px)/1.15 "Playfair Display",serif;margin:15px 0 24px}.about-copy p{color:#aaa;line-height:1.9;font-size:14px}.gold-line{width:55px;height:2px;background:var(--gold);margin:25px 0}
+.services{background:#171717}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:32px 28px;border:1px solid #ffffff1c;min-height:245px;transition:.25s}.service:hover{border-color:var(--gold)}.service-num{color:var(--gold);font-size:12px;letter-spacing:2px}.service h3{font:500 25px "Playfair Display",serif;margin:28px 0 12px}.service p{font-size:13px;line-height:1.8;color:#aaa}
+.projects{background:var(--cream);color:#171717}.projects .section-head p{color:#68645d}.project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.project-card{background:#fff}.project-img{height:225px;background-size:cover;background-position:center}.project-card:nth-child(1) .project-img{background-image:url('https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=85')}.project-card:nth-child(2) .project-img{background-image:url('https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=85')}.project-card:nth-child(3) .project-img{background-image:url('https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=900&q=85')}.project-info{padding:23px}.tag{font-size:10px;text-transform:uppercase;letter-spacing:1.5px;color:#947333}.project-info h3{font:500 23px "Playfair Display",serif;margin:10px 0}.project-info p{font-size:13px;color:#777;line-height:1.7}.project-info a{display:inline-block;color:#8d6a2c;font-size:11px;text-transform:uppercase;letter-spacing:1px;margin-top:10px;border-bottom:1px solid #c7a45b;padding-bottom:5px}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:25px}.why-item{border-top:1px solid #55472d;padding-top:22px}.why-item b{font:500 24px "Playfair Display",serif;color:var(--gold2)}.why-item p{color:#aaa;font-size:13px;line-height:1.8}
+.cta{background:linear-gradient(90deg,rgba(9,9,9,.94),rgba(9,9,9,.74)),url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1800&q=85') center/cover;text-align:center;padding:100px 20px}.cta h2{font:500 clamp(36px,5vw,58px) "Playfair Display",serif;margin:15px 0}.cta p{color:#ccc;max-width:570px;margin:0 auto 30px;line-height:1.8}
+footer{padding:55px 0 25px;background:#090909}.footer-top{display:flex;justify-content:space-between;gap:35px;flex-wrap:wrap;padding-bottom:40px}.footer-brand p{color:#888;font-size:13px;line-height:1.8;max-width:310px}.footer-links{display:flex;gap:55px}.footer-links div{display:grid;gap:13px;align-content:start}.footer-links strong{font-size:11px;color:var(--gold2);letter-spacing:1.5px;text-transform:uppercase;margin-bottom:6px}.footer-links a,.footer-links span{font-size:12px;color:#aaa}.copyright{border-top:1px solid #ffffff18;padding-top:20px;color:#777;font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.whatsapp{position:fixed;right:22px;bottom:22px;z-index:10;background:#1fbf67;color:#fff;padding:14px 18px;border-radius:50px;font-size:12px;font-weight:700;box-shadow:0 8px 25px #0008}
+@media(max-width:800px){.navlinks{display:none}.hero{min-height:690px}.about-grid{grid-template-columns:1fr;gap:38px}.about-photo{height:350px;order:2}.service-grid,.project-grid{grid-template-columns:1fr}.project-img{height:250px}.why-grid{grid-template-columns:1fr 1fr}.footer-links{gap:30px}}
+@media(max-width:480px){nav{height:70px}.brand{font-size:21px}.nav-cta{padding:10px 12px;font-size:10px}.hero{min-height:650px}.hero p{font-size:14px}.hero-content{padding-top:75px}section{padding:75px 0}.why-grid{grid-template-columns:1fr}.footer-links{width:100%;justify-content:space-between}}
+</style>
+</head>
+<body>
+<nav class="wrap">
+  <a class="brand" href="#home">11<span>Y</span>ARDS</a>
+  <div class="navlinks"><a href="#about">ABOUT</a><a href="#services">WHAT WE DO</a><a href="#projects">PROJECTS</a><a href="#contact">CONTACT</a></div>
+  <a class="nav-cta" href="https://wa.me/918141068977?text=Hi%2011%20Yards%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener">Let's Talk</a>
+</nav>
+
+<header class="hero" id="home">
+ <div class="wrap hero-content">
+  <div class="eyebrow">Real Estate Advisory · Ahmedabad</div>
+  <h1>Your Property.<br><em>Our Priority.</em></h1>
+  <p>Discover the right property with clarity and confidence. From your first home to your next investment, 11 Yards makes real estate easier to explore.</p>
+  <div class="hero-actions"><a class="btn fill" href="#projects">Explore Properties</a><a class="btn" href="#about">Discover 11 Yards</a></div>
+ </div>
+ <div class="scroll-note">SCROLL TO EXPLORE</div>
+</header>
+
+<section id="about">
+ <div class="wrap about-grid">
+  <div class="about-photo" role="img" aria-label="Contemporary luxury home"></div>
+  <div class="about-copy">
+   <div class="eyebrow">A clearer way to find property</div>
+   <h2>Real estate, made easier.</h2>
+   <div class="gold-line"></div>
+   <p>At 11 Yards, we believe finding a home or making a property investment should feel simple, informed and transparent.</p>
+   <p>We help you explore carefully selected residential, commercial and plotted developments, understand your options and take the next step with confidence.</p>
+   <p>Our focus is straightforward: understand what matters to you, share relevant opportunities and support your property journey.</p>
+   <a class="btn" href="#contact">Get in Touch</a>
+  </div>
+ </div>
+</section>
+
+<section class="services" id="services">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">What we do</div><h2>Property choices for every ambition.</h2><p>Whether you are looking for a place to call home or an opportunity to grow your portfolio, start with the right information.</p></div>
+  <div class="service-grid">
+   <article class="service"><div class="service-num">01 / RESIDENTIAL</div><h3>Find your home</h3><p>Explore apartments, premium residences and homes in locations that match your lifestyle and priorities.</p></article>
+   <article class="service"><div class="service-num">02 / COMMERCIAL</div><h3>Build your business</h3><p>Discover shops, offices and commercial spaces for business owners and property investors.</p></article>
+   <article class="service"><div class="service-num">03 / PLOTTED DEVELOPMENTS</div><h3>Invest in land</h3><p>Explore plotted developments and upcoming opportunities with clear project information.</p></article>
+  </div>
+ </div>
+</section>
+
+<section class="projects" id="projects">
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">Curated opportunities</div><h2>Explore what’s possible.</h2><p>A glimpse of the property categories we help clients explore. Contact us for current availability, pricing and project details.</p></div>
+  <div class="project-grid">
+   <article class="project-card"><div class="project-img"></div><div class="project-info"><div class="tag">Residential</div><h3>Premium Homes</h3><p>Thoughtfully selected homes for modern living across Ahmedabad.</p><a href="https://wa.me/918141068977?text=I%20am%20interested%20in%20premium%20residential%20projects.">Enquire Now ↗</a></div></article>
+   <article class="project-card"><div class="project-img"></div><div class="project-info"><div class="tag">Commercial</div><h3>Business Spaces</h3><p>Commercial opportunities for entrepreneurs and investors.</p><a href="https://wa.me/918141068977?text=I%20am%20interested%20in%20commercial%20properties.">Enquire Now ↗</a></div></article>
+   <article class="project-card"><div class="project-img"></div><div class="project-info"><div class="tag">Plotted Developments</div><h3>Land & Plots</h3><p>Explore plotted developments and upcoming land opportunities.</p><a href="https://wa.me/918141068977?text=I%20am%20interested%20in%20plots%20and%20land.">Enquire Now ↗</a></div></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="section-head"><div class="eyebrow">The 11 Yards approach</div><h2>Confidence at every step.</h2></div>
+  <div class="why-grid">
+   <div class="why-item"><b>01</b><p><strong>Understand your needs</strong><br>We start with your goals, budget and preferred location.</p></div>
+   <div class="why-item"><b>02</b><p><strong>Relevant options</strong><br>Explore opportunities aligned with what you are looking for.</p></div>
+   <div class="why-item"><b>03</b><p><strong>Clear information</strong><br>Get project details to help you compare and evaluate.</p></div>
+   <div class="why-item"><b>04</b><p><strong>Personal guidance</strong><br>Move forward with support through your property journey.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="cta" id="contact">
+ <div class="eyebrow">Let’s find the right opportunity</div>
+ <h2>Your next move starts here.</h2>
+ <p>Tell us what you are looking for. Our team will help you explore property options that fit your requirements.</p>
+ <a class="btn fill" href="https://wa.me/918141068977?text=Hi%2011%20Yards%2C%20I%20would%20like%20help%20with%20a%20property%20search." target="_blank" rel="noopener">Connect on WhatsApp</a>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="footer-top">
+   <div class="footer-brand"><a class="brand" href="#home">11<span>Y</span>ARDS</a><p>Your Property. Our Priority.<br>Making real estate discovery and investment easier.</p></div>
+   <div class="footer-links">
+    <div><strong>Explore</strong><a href="#about">About Us</a><a href="#services">What We Do</a><a href="#projects">Properties</a></div>
+    <div><strong>Connect</strong><a href="https://wa.me/918141068977" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/11yards_/" target="_blank" rel="noopener">Instagram</a><span>Ahmedabad, Gujarat</span></div>
+   </div>
+  </div>
+  <div class="copyright"><span>© <span id="year"></span> 11 Yards. All rights reserved.</span><span>Real estate made easier.</span></div>
+ </div>
+</footer>
+<a class="whatsapp" href="https://wa.me/918141068977?text=Hi%2011%20Yards%2C%20I%20am%20looking%20for%20a%20property." target="_blank" rel="noopener" aria-label="Chat with 11 Yards on WhatsApp">WhatsApp ↗</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
